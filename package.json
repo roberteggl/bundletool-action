@@ -51,7 +51,7 @@
     "fflate": "^0.8.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
+    "@biomejs/biome": "2.6.12",
     "@github/local-action": "7.0.1",
     "@rollup/plugin-commonjs": "29.1.2",
     "@rollup/plugin-node-resolve": "16.1.0",
