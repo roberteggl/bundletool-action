@@ -53,15 +53,15 @@
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
     "@github/local-action": "7.0.1",
-    "@rollup/plugin-commonjs": "29.0.3",
-    "@rollup/plugin-node-resolve": "16.0.3",
-    "@types/node": "24.19.4",
+    "@rollup/plugin-commonjs": "29.1.2",
+    "@rollup/plugin-node-resolve": "16.1.0",
+    "@types/node": "24.19.5",
     "@vitest/coverage-v8": "5.1.2",
     "esbuild": "0.28.2",
-    "rimraf": "6.1.4",
-    "rollup": "4.68.9",
+    "rimraf": "6.1.6",
+    "rollup": "4.71.1",
     "rollup-plugin-esbuild": "6.2.1",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   },
   "optionalDependencies": {
